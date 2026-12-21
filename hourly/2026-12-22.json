@@ -1,0 +1,17 @@
+{"version": 1, "date": "2026-12-22",
+ "series": [
+  {"id": "usd-card-buy", "title": "USD по карте, покупка", "unit": "грн", "source": "Monobank", "points": [["2026-12-22T00:05:00+02:00",45.04]]},
+  {"id": "usd-card-sell", "title": "USD по карте, продажа", "unit": "грн", "source": "Monobank", "points": [["2026-12-22T00:05:00+02:00",45.4401]]},
+  {"id": "eur-card-buy", "title": "EUR по карте, покупка", "unit": "грн", "source": "Monobank", "points": [["2026-12-22T00:05:00+02:00",48.1]]},
+  {"id": "eur-card-sell", "title": "EUR по карте, продажа", "unit": "грн", "source": "Monobank", "points": [["2026-12-22T00:05:00+02:00",48.771]]},
+  {"id": "usd-cash-buy", "title": "USD в кассе, покупка", "unit": "грн", "source": "ПриватБанк", "points": [["2026-12-22T00:05:00+02:00",44.85]]},
+  {"id": "usd-cash-sell", "title": "USD в кассе, продажа", "unit": "грн", "source": "ПриватБанк", "points": [["2026-12-22T00:05:00+02:00",45.45]]},
+  {"id": "eur-cash-buy", "title": "EUR в кассе, покупка", "unit": "грн", "source": "ПриватБанк", "points": [["2026-12-22T00:05:00+02:00",47.9]]},
+  {"id": "eur-cash-sell", "title": "EUR в кассе, продажа", "unit": "грн", "source": "ПриватБанк", "points": [["2026-12-22T00:05:00+02:00",48.9]]},
+  {"id": "btc-buy", "title": "Bitcoin, покупка", "unit": "USD", "source": "биржа", "points": [["2026-12-22T00:05:00+02:00",44945.0]]},
+  {"id": "btc-sell", "title": "Bitcoin, продажа", "unit": "USD", "source": "биржа", "points": [["2026-12-22T00:05:00+02:00",44945.1]]},
+  {"id": "eth-buy", "title": "Ethereum, покупка", "unit": "USD", "source": "биржа", "points": [["2026-12-22T00:05:00+02:00",1477.66]]},
+  {"id": "eth-sell", "title": "Ethereum, продажа", "unit": "USD", "source": "биржа", "points": [["2026-12-22T00:05:00+02:00",1477.67]]},
+  {"id": "usdt-buy", "title": "Tether (USDT), покупка", "unit": "USD", "source": "биржа", "points": [["2026-12-22T00:05:00+02:00",0.9988]]},
+  {"id": "usdt-sell", "title": "Tether (USDT), продажа", "unit": "USD", "source": "биржа", "points": [["2026-12-22T00:05:00+02:00",0.99881]]}
+ ]}
